@@ -1,0 +1,256 @@
+# Nexayi Blog Translation Template
+# Copyright (C) 2024 71NEXT
+# This file is distributed under the same license as the Nexayi Blog theme.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Nexayi Blog 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: header.php
+msgid "秦毅數位科技"
+msgstr ""
+
+#: header.php, footer.php
+msgid "解決方案"
+msgstr ""
+
+#: header.php, footer.php
+msgid "ESG 永續報告系統"
+msgstr ""
+
+#: header.php, footer.php
+msgid "舊系統翻新改造"
+msgstr ""
+
+#: header.php, footer.php
+msgid "企業應用系統"
+msgstr ""
+
+#: header.php, footer.php
+msgid "品牌形象官網"
+msgstr ""
+
+#: header.php, footer.php
+msgid "服務項目"
+msgstr ""
+
+#: header.php, footer.php
+msgid "研究與策略"
+msgstr ""
+
+#: header.php, footer.php
+msgid "UX/UI 設計"
+msgstr ""
+
+#: header.php, footer.php
+msgid "軟體開發"
+msgstr ""
+
+#: header.php, footer.php
+msgid "數位顧問"
+msgstr ""
+
+#: header.php, footer.php
+msgid "維運服務"
+msgstr ""
+
+#: header.php
+msgid "案例"
+msgstr ""
+
+#: header.php
+msgid "方法論"
+msgstr ""
+
+#: header.php
+msgid "部落格"
+msgstr ""
+
+#: header.php
+msgid "關於我們"
+msgstr ""
+
+#: header.php
+msgid "預約諮詢"
+msgstr ""
+
+#: footer.php
+msgid "資源中心"
+msgstr ""
+
+#: footer.php
+msgid "常見問題"
+msgstr ""
+
+#: footer.php
+msgid "法律條款"
+msgstr ""
+
+#: footer.php
+msgid "隱私權政策"
+msgstr ""
+
+#: footer.php
+msgid "Cookie 政策"
+msgstr ""
+
+#: footer.php
+msgid "保留所有權利。"
+msgstr ""
+
+#: index.php
+msgid "71NEXT 部落格"
+msgstr ""
+
+#: index.php
+msgid "分享數位轉型、UX/UI 設計、軟體開發的專業見解與最佳實踐"
+msgstr ""
+
+#: index.php
+msgid "全部"
+msgstr ""
+
+#: index.php
+msgid "目前沒有文章"
+msgstr ""
+
+#: index.php
+msgid "我們正在努力撰寫內容，請稍後再來。"
+msgstr ""
+
+#: index.php, single.php
+msgid "準備開始您的數位轉型之旅？"
+msgstr ""
+
+#: index.php, single.php
+msgid "讓我們的專家團隊協助您打造符合商業目標的數位產品"
+msgstr ""
+
+#: index.php, single.php
+msgid "預約免費諮詢"
+msgstr ""
+
+#: single.php
+msgid "分鐘閱讀"
+msgstr ""
+
+#: single.php
+msgid "相關文章"
+msgstr ""
+
+#: single.php
+msgid "分享文章："
+msgstr ""
+
+#: single.php
+msgid "需要專業的數位轉型協助？"
+msgstr ""
+
+#: template-parts/content-card.php
+msgid "閱讀更多"
+msgstr ""
+
+#: archive.php
+msgid "分類"
+msgstr ""
+
+#: archive.php
+msgid "標籤"
+msgstr ""
+
+#: archive.php
+msgid "日期存檔"
+msgstr ""
+
+#: archive.php
+msgid "文章存檔"
+msgstr ""
+
+#: archive.php
+msgid "沒有找到相關文章"
+msgstr ""
+
+#: archive.php
+msgid "請嘗試其他分類或回到首頁。"
+msgstr ""
+
+#: archive.php, 404.php
+msgid "返回首頁"
+msgstr ""
+
+#: search.php
+msgid "搜尋結果"
+msgstr ""
+
+#: search.php
+msgid "沒有找到相關結果"
+msgstr ""
+
+#: search.php
+msgid "請嘗試使用其他關鍵字搜尋。"
+msgstr ""
+
+#: searchform.php
+msgid "搜尋文章..."
+msgstr ""
+
+#: 404.php
+msgid "頁面不存在"
+msgstr ""
+
+#: 404.php
+msgid "抱歉，您要找的頁面可能已被移除或連結錯誤。"
+msgstr ""
+
+#: 404.php
+msgid "返回部落格首頁"
+msgstr ""
+
+#: 404.php
+msgid "前往官網首頁"
+msgstr ""
+
+#: functions.php
+msgid "Primary Menu"
+msgstr ""
+
+#: functions.php
+msgid "Footer Solutions"
+msgstr ""
+
+#: functions.php
+msgid "Footer Services"
+msgstr ""
+
+#: functions.php
+msgid "Footer Resources"
+msgstr ""
+
+#: functions.php
+msgid "Footer Legal"
+msgstr ""
+
+#: functions.php
+msgid "Sidebar"
+msgstr ""
+
+#: functions.php
+msgid "Add widgets here."
+msgstr ""
+
+#: functions.php
+msgid "Previous"
+msgstr ""
+
+#: functions.php
+msgid "Next"
+msgstr ""
